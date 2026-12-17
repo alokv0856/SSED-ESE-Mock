@@ -19,7 +19,7 @@ variable "backend_image" {
 variable "frontend_host_port" {
   description = "Host port exposed for the frontend Nginx proxy"
   type        = number
-  default     = 8080
+  default     = 8088
 }
 
 variable "db_name" {
